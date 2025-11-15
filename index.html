@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <!-- Fuente DM Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+
+    <title>Frontend Mentor | Expenses chart component</title>
+  </head>
+  <body>
+    <main class="app">
+      <section class="chart">
+        <!-- HEADER -->
+        <header class="chart__header">
+          <div>
+            <p class="label">My balance</p>
+            <p class="amount">$921.48</p>
+          </div>
+          <img src="images/logo.svg" alt="logo" class="logo" />
+        </header>
+
+        <!-- BODY -->
+        <div class="chart__body">
+          <h2 class="chart__title">Spending - Last 7 days</h2>
+
+          <div class="chart__bars">
+            <!-- JS injects bars here -->
+          </div>
+
+          <div class="chart__divider"></div>
+
+          <div class="chart__summary">
+            <div class="chart__summary-item--left">
+              <p class="chart__summary-item--label">Total this month</p>
+              <p class="chart__summary-item--amount">$478.33</p>
+            </div>
+
+            <div class="chart__summary-item--right">
+              <p class="chart__summary-item--percent">+2.4%</p>
+              <p class="chart__summary-item--info">from last month</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
